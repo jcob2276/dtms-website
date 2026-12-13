@@ -11,7 +11,7 @@ function cityTrustLine(dict, city) {
 }
 
 const HERO_TEXT = {
-  pl: { title: 'Kurs na wózek widłowy i uprawnienia UDT', home: 'w Krośnie', line: 'Wózki widłowe, podesty, suwnice, HDS · egzamin UDT · szkolimy też w firmach', dates: 'Zobacz terminy' },
+  pl: { title: 'Kurs na wózki widłowe i uprawnienia UDT', home: 'w Krośnie', line: 'Wózki widłowe, podesty, suwnice, HDS · egzamin UDT · szkolimy też w firmach', dates: 'Zobacz terminy' },
   en: { title: 'Forklift and UDT operator courses', home: 'in Krosno', line: 'Forklifts, platforms, cranes, HDS · UDT exam · on-site training for companies', dates: 'See dates' },
   ua: { title: 'Курси на навантажувач та UDT', home: 'у Кросно', line: 'Навантажувачі, платформи, крани, HDS · іспит UDT · навчання у фірмах', dates: 'Дати курсів' },
 };
