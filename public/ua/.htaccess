@@ -1,0 +1,3 @@
+# Celowo bez reguł. Ten plik nadpisuje przy deployu starą kopię .htaccess,
+# która została na serwerze w katalogu /ua/ i przekierowywała /ua/ na /pl/.
+# Reguły obowiązują z głównego public/.htaccess (tak jak dla /pl/ i /en/).
