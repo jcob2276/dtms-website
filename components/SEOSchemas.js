@@ -4,7 +4,7 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "DTMS Marek Soboń - Szkolenia Techniczne",
-  "image": "https://szkoleniadtms.pl/obrazy/sekcja-hero.webp",
+  "image": "https://szkoleniadtms.pl/obrazy/sekcja-hero-1920.webp",
   "@id": "https://szkoleniadtms.pl",
   "url": "https://szkoleniadtms.pl",
   "telephone": CONTACT_INFO.phoneFull,
