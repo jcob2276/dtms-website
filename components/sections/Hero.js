@@ -28,7 +28,7 @@ export default function Hero({ dict, lang, city }) {
         <picture>
           <source
             media="(max-width: 768px)"
-            srcSet="/obrazy/sekcja-hero-mobile.webp"
+            srcSet="/obrazy/sekcja-hero-telefon.webp"
           />
           <img
             src="/obrazy/sekcja-hero-1920.webp"
@@ -48,7 +48,7 @@ export default function Hero({ dict, lang, city }) {
       >
         <div className="w-52 md:w-[400px] -ml-2 md:-ml-4">
           <Image
-            src="/obrazy/logo-biale.webp"
+            src="/obrazy/logo-biale-400.webp"
             alt=""
             aria-hidden="true"
             width={460}
