@@ -44,6 +44,9 @@ ServerSignature Off
   RewriteRule ^kursy-udt-rzeszow/?$ /pl/kursy-udt-rzeszow/ [R=301,L]
   RewriteRule ^kursy-udt-gorlice/?$ /pl/kursy-udt-gorlice/ [R=301,L]
   RewriteRule ^kursy-udt-brzozow/?$ /pl/kursy-udt-brzozow/ [R=301,L]
+
+  # Wycofana podstrona: deploy nie usuwa plików z serwera, więc kierujemy na ofertę
+  RewriteRule ^(pl|en|ua)/kurs-napelniania-butli(/.*)?$ /$1/uslugi/ [R=302,L]
 </IfModule>
 
 # ——————————————————————————————————————————
