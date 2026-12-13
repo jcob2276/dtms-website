@@ -23,7 +23,7 @@ export default function UpcomingCourses({ dict, lang }) {
   }, [attempt]);
 
   return (
-    <section className="py-12 bg-white border-b border-slate-100">
+    <section id="terminy" className="scroll-mt-24 py-12 bg-white border-b border-slate-100">
       <div className="container max-w-4xl px-6 text-center">
         <div className="flex flex-col items-center mb-8">
           <div className="flex items-center gap-2 mb-2">
