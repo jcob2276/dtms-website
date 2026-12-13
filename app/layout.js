@@ -2,8 +2,8 @@ import { Inter, Outfit } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin', 'latin-ext'], display: 'swap' });
-const outfit = Outfit({ subsets: ['latin'], display: 'swap', variable: '--font-display' });
+const inter = Inter({ subsets: ['latin', 'latin-ext'], display: 'swap', preload: false });
+const outfit = Outfit({ subsets: ['latin'], display: 'swap', variable: '--font-display', preload: false });
 
 export default function RootLayout({ children }) {
   return (
@@ -13,7 +13,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://www.google-analytics.com" />
         <link rel="preconnect" href="https://connect.facebook.net" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preload" as="image" href="/obrazy/sekcja-hero-mobile.webp" media="(max-width: 768px)" fetchPriority="high" />
+        <link rel="preload" as="image" href="/obrazy/sekcja-hero-telefon.webp" media="(max-width: 768px)" fetchPriority="high" />
         <link rel="preload" as="image" href="/obrazy/sekcja-hero-1920.webp" media="(min-width: 769px)" fetchPriority="high" />
         <script
           id="init-cm"

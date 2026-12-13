@@ -33,7 +33,7 @@ export default function Navbar({ dict, lang }) {
         {/* Logo */}
         <Link href={`/${lang}`} className="relative h-16 w-56 transition-transform hover:scale-105">
           <Image
-            src="/obrazy/logo-biale.webp"
+            src="/obrazy/logo-biale-400.webp"
             alt="DTMS - Szkolenia Techniczne Krosno - Logo"
             fill
             className="object-contain"
@@ -115,7 +115,7 @@ export default function Navbar({ dict, lang }) {
           <div className="min-h-dvh flex flex-col">
             <div className="h-24 px-6 flex justify-between items-center border-b border-white/10 bg-slate-950">
               <div className="relative h-12 w-40">
-                <Image src="/obrazy/logo-biale.webp" alt="DTMS" fill className="object-contain" />
+                <Image src="/obrazy/logo-biale-400.webp" alt="DTMS" fill className="object-contain" />
               </div>
               <button
                 onClick={() => setMobileMenu(false)}
