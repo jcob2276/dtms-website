@@ -11,9 +11,9 @@ function cityTrustLine(dict, city) {
 }
 
 const HERO_TEXT = {
-  pl: { title: 'Kurs na wózki widłowe i uprawnienia UDT', home: 'w Krośnie', line: 'Wózki widłowe, podesty, suwnice, HDS · egzamin UDT · szkolimy też w firmach', dates: 'Zobacz terminy' },
-  en: { title: 'Forklift and UDT operator courses', home: 'in Krosno', line: 'Forklifts, platforms, cranes, HDS · UDT exam · on-site training for companies', dates: 'See dates' },
-  ua: { title: 'Курси на навантажувач та UDT', home: 'у Кросно', line: 'Навантажувачі, платформи, крани, HDS · іспит UDT · навчання у фірмах', dates: 'Дати курсів' },
+  pl: { title: 'Kurs na wózki widłowe i uprawnienia UDT', home: 'w Krośnie', line: 'Wózki widłowe, podesty, suwnice, HDS · egzamin UDT · szkolimy też w firmach' },
+  en: { title: 'Forklift and UDT operator courses', home: 'in Krosno', line: 'Forklifts, platforms, cranes, HDS · UDT exam · on-site training for companies' },
+  ua: { title: 'Курси на навантажувач та UDT', home: 'у Кросно', line: 'Навантажувачі, платформи, крани, HDS · іспит UDT · навчання у фірмах' },
 };
 
 export default function Hero({ dict, lang, city }) {
@@ -60,7 +60,6 @@ export default function Hero({ dict, lang, city }) {
         </div>
         <h1 className="mt-4 max-w-xl text-2xl md:text-4xl font-black leading-tight text-white drop-shadow-lg">{heading}</h1>
         <p className="mt-2 max-w-md text-sm md:text-base font-bold leading-snug text-white/95 drop-shadow-lg">{text.line}</p>
-        <a href="#terminy" className="mt-4 inline-flex min-h-11 items-center rounded-full bg-white px-6 text-base font-black text-slate-900 shadow-xl hover:bg-blue-50">{text.dates}</a>
         {trustLine && (
           <p className="mt-2 max-w-md text-sm font-bold leading-snug text-white/95 drop-shadow-lg md:text-base">
             {trustLine}
