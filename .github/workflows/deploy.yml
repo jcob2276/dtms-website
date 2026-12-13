@@ -33,5 +33,5 @@ jobs:
             set net:reconnect-interval-multiplier 2;
             set ftp:passive-mode true;
             open -u '${{ secrets.FTP_USERNAME }}','${{ secrets.FTP_PASSWORD }}' ${{ secrets.FTP_SERVER }};
-            mirror -R -v ./out/ /public_html/szkoleniadtms.pl/;
+            mirror -R -v --parallel=8 ./out/ /public_html/szkoleniadtms.pl/;
           "
