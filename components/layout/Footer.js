@@ -72,7 +72,7 @@ export default function Footer({ dict, lang }) {
                 src={mapEmbedUrl}
                 className="relative z-10 w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-700"
                 allowFullScreen
-                loading="eager"
+                loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Mapa dojazdu Google"
               ></iframe>

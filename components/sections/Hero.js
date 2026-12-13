@@ -31,7 +31,7 @@ export default function Hero({ dict, lang, city }) {
             srcSet="/obrazy/sekcja-hero-mobile.webp"
           />
           <img
-            src="/obrazy/sekcja-hero.webp"
+            src="/obrazy/sekcja-hero-1920.webp"
             alt="DTMS Szkolenia Techniczne - Tło"
             className="w-full h-full object-cover"
             // High priority for LCP
