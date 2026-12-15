@@ -8,7 +8,7 @@ export default function sitemap() {
   const baseUrl = 'https://szkoleniadtms.pl';
   const locales = ['pl', 'en', 'ua'];
   const cities = ['krosno', 'jaslo', 'sanok', 'rzeszow', 'gorlice', 'brzozow'];
-  const pages = ['', '/uslugi', '/polityka-prywatnosci'];
+  const pages = ['', '/uslugi', '/kurs-wozki-widlowe', '/polityka-prywatnosci'];
 
   const sitemapEntries = [];
 
