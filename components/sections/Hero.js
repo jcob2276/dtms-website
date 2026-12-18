@@ -10,16 +10,7 @@ function cityTrustLine(dict, city) {
   return template.replace('{city}', city.name).replace('{distance}', String(city.distance));
 }
 
-const HERO_TEXT = {
-  pl: { title: 'Kurs na wózki widłowe i uprawnienia UDT', home: 'w Krośnie', line: 'Wózki widłowe, podesty, suwnice, HDS · egzamin UDT · szkolimy też w firmach' },
-  en: { title: 'Forklift and UDT operator courses', home: 'in Krosno', line: 'Forklifts, platforms, cranes, HDS · UDT exam · on-site training for companies' },
-  ua: { title: 'Курси на навантажувач та UDT', home: 'у Кросно', line: 'Навантажувачі, платформи, крани, HDS · іспит UDT · навчання у фірмах' },
-};
-
 export default function Hero({ dict, lang, city }) {
-  const text = HERO_TEXT[lang] || HERO_TEXT.pl;
-  // City names stay in the nominative behind a dash, so no language needs inflected forms here.
-  const heading = city ? `${text.title} – ${lang === 'ua' ? city.uaName : city.name}` : `${text.title} ${text.home}`;
   const trustLine = cityTrustLine(dict, city);
   return (
     <section className="relative h-[calc(100dvh-6rem)] w-full flex items-start p-6 md:p-12">
@@ -44,22 +35,23 @@ export default function Hero({ dict, lang, city }) {
 
       {/* Top Left Logo */}
       <div
-        className="relative z-10 mt-8 md:mt-24 [animation:var(--animation-slide-right)]"
+        className="relative z-10 w-64 md:w-[460px] mt-28 md:mt-32 -ml-2 md:-ml-4 [animation:var(--animation-slide-right)]"
       >
-        <div className="w-52 md:w-[400px] -ml-2 md:-ml-4">
+        <h1 className="w-full">
+          <span className="sr-only">
+            {city ? `${dict.hero?.h1_city || "Kursy UDT"} ${city.name}` : (dict.hero?.h1 || "Profesjonalne Szkolenia UDT Krosno")}
+          </span>
           <Image
-            src="/obrazy/logo-biale-400.webp"
+            src="/obrazy/logo-biale.webp"
             alt=""
             aria-hidden="true"
             width={460}
             height={230}
             className="w-full h-auto drop-shadow-2xl"
             priority
-            sizes="(max-width: 768px) 208px, 400px"
+            sizes="(max-width: 768px) 256px, 460px"
           />
-        </div>
-        <h1 className="mt-4 max-w-xl text-2xl md:text-4xl font-black leading-tight text-white drop-shadow-lg">{heading}</h1>
-        <p className="mt-2 max-w-md text-sm md:text-base font-bold leading-snug text-white/95 drop-shadow-lg">{text.line}</p>
+        </h1>
         {trustLine && (
           <p className="mt-2 max-w-md text-sm font-bold leading-snug text-white/95 drop-shadow-lg md:text-base">
             {trustLine}
