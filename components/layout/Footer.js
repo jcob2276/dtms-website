@@ -1,4 +1,5 @@
 'use client';
+import { useRef } from 'react';
 import Link from 'next/link';
 import { Phone, Mail, MapPin, ShieldCheck, ExternalLink } from 'lucide-react';
 import Image from 'next/image';
@@ -8,6 +9,8 @@ import CityLinks from '@/components/CityLinks';
 
 
 export default function Footer({ dict, lang }) {
+  const certificateRef = useRef(null);
+  const certificateAlt = 'Certyfikat TGLS Quality Alliance 2026–2029';
   const currentYear = new Date().getFullYear();
   const mapEmbedUrl = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2586.643033575641!2d21.75895781570119!3d49.68233777937762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473c4f743419082f%3A0xc3b83b3e6c38703a!2sIgnacego%20%C5%81ukasiewicza%2063%2C%2038-400%20Krosno!5e0!3m2!1spl!2spl!4v1664221000000!5m2!1spl!2spl';
   const mapDirectionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=Ignacego%20%C5%81ukasiewicza%2063%2C%2038-400%20Krosno';
@@ -93,15 +96,36 @@ export default function Footer({ dict, lang }) {
             <h4 className="text-[10px] font-black mb-8 uppercase tracking-[0.3em] text-blue-500">
               {dict.common.certificates}
             </h4>
-            <div className="relative w-full max-w-[240px] transition-transform hover:scale-105 duration-500">
+            <button
+              type="button"
+              onClick={() => certificateRef.current?.showModal()}
+              className="relative w-full max-w-[240px] cursor-zoom-in transition-transform hover:scale-105 duration-500"
+              aria-haspopup="dialog"
+            >
               <Image
-                src="/obrazy/certyfikat.webp"
-                alt="Certyfikat ISO"
-                width={400}
-                height={300}
+                src="/obrazy/certyfikat.jpg"
+                alt={certificateAlt}
+                width={1600}
+                height={1131}
+                sizes="240px"
                 className="rounded-2xl border border-white/10 shadow-2xl w-full h-auto"
               />
-            </div>
+            </button>
+            <dialog
+              ref={certificateRef}
+              onClick={() => certificateRef.current?.close()}
+              className="m-auto max-w-none max-h-none bg-transparent p-0 cursor-zoom-out backdrop:bg-black/80"
+              aria-label={certificateAlt}
+            >
+              <Image
+                src="/obrazy/certyfikat.jpg"
+                alt={certificateAlt}
+                width={1600}
+                height={1131}
+                sizes="(max-width: 900px) 92vw, 850px"
+                className="rounded-xl w-[min(92vw,850px,120vh)] h-auto"
+              />
+            </dialog>
           </div>
         </div>
 
