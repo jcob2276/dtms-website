@@ -13,7 +13,7 @@ export const MACHINES = [
 export const STEPS = [
   { title: 'Dzwonisz', text: 'Mówimy, kiedy start i ile to kosztuje.' },
   { title: 'Ćwiczysz', text: 'Instruktor obok, zero spiny.' },
-  { title: 'Zdajesz', text: 'Egzamin UDT i papiery są Twoje.' },
+  { title: 'Zdajesz', text: 'Egzamin UDT i kwalifikacje są Twoje.' },
 ];
 
 export const FEARS = [

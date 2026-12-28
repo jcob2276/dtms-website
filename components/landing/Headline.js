@@ -13,7 +13,7 @@ export default function Headline() {
   return (
     <h1 className="text-[2.9rem] font-black leading-[0.95] text-balance md:text-6xl">
       Wskakuj {target}<br />
-      <span className="text-blue-400">Papiery ogarniesz u nas.</span>
+      <span className="text-blue-400">Zdobądź umiejętności i kwalifikacje.</span>
     </h1>
   );
 }

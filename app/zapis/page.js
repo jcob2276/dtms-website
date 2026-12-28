@@ -60,7 +60,7 @@ export default function UprawnieniaPage() {
 
         <section className="bg-blue-600 py-12 text-white md:py-16">
           <div className="mx-auto max-w-5xl px-5">
-            <h2 className="mb-6 text-center text-4xl font-black md:text-5xl">3 kroki do papierów</h2>
+            <h2 className="mb-6 text-center text-4xl font-black md:text-5xl">3 kroki do kwalifikacji</h2>
             <ol className="grid gap-3 md:grid-cols-3 md:gap-6">
               {STEPS.map((step, index) => (
                 <li key={step.title} className="flex items-center gap-4 rounded-2xl bg-white p-4 text-slate-900 md:block md:p-6 md:text-center">
