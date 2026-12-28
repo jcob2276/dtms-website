@@ -44,7 +44,7 @@ export default function UprawnieniaPage() {
           <div className="mx-auto grid max-w-6xl gap-6 px-4 pb-10 pt-2 md:grid-cols-[1fr_400px] md:items-center md:gap-10 md:px-5 md:pb-14">
             <div>
               <Headline />
-              <p className="mt-3 text-lg text-white/80">Uczymy od zera i po ludzku, aż do egzaminu UDT w Krośnie.</p>
+              <p className="mt-3 text-lg text-white/80">Uczymy od zera i prowadzimy aż do egzaminu UDT w Krośnie.</p>
               <p className="mt-3 font-bold"><Stars /> ponad 230 opinii w Google</p>
               <CallButton className="mt-4 md:hidden" />
               <NextStart />
@@ -76,7 +76,7 @@ export default function UprawnieniaPage() {
         <TrustWall />
 
         <section className="mx-auto max-w-2xl px-5 py-14 md:py-20">
-          <h2 className="mb-4 text-center text-4xl font-black md:text-5xl">Masz pietra?</h2>
+          <h2 className="mb-4 text-center text-4xl font-black md:text-5xl">Masz pytania?</h2>
           {FEARS.map(([question, answer]) => (
             <details key={question} className="border-b border-slate-200 py-4">
               <summary className="cursor-pointer text-lg font-bold">{question}</summary>
@@ -88,7 +88,7 @@ export default function UprawnieniaPage() {
         <Stripe />
         <section className="bg-gradient-to-b from-blue-700 to-[#0F172A] px-4 py-14 md:py-20">
           <div className="mx-auto max-w-md">
-            <h2 className="mb-6 text-center text-5xl font-black leading-none text-white md:text-6xl">Pogadajmy o terminie</h2>
+            <h2 className="mb-6 text-center text-5xl font-black leading-none text-white md:text-6xl">Zapytaj o termin</h2>
             <ContactBox />
             <p className="mt-4 text-center text-sm text-white/60">Trafiłeś do nas z Facebooka? Wspomnij o tym.</p>
           </div>

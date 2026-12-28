@@ -16,7 +16,7 @@ export default function Chooser() {
   return (
     <section id="maszyny" className="scroll-mt-0 bg-white py-12 md:py-16">
       <div className="mx-auto max-w-3xl px-4">
-        <h2 className="text-center text-3xl font-black md:text-4xl">Czym chcesz jeździć i kręcić?</h2>
+        <h2 className="text-center text-3xl font-black md:text-4xl">Na czym chcesz pracować?</h2>
         <p className="mt-2 text-center text-lg text-slate-600">Kliknij w zdjęcie.</p>
         <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-6">
           {MACHINES.map((item) => (

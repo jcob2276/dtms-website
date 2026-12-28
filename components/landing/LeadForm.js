@@ -57,7 +57,7 @@ export default function LeadForm({ machine = 'nie-wiem' }) {
         {status === 'sending' ? 'Wysyłam…' : 'Oddzwońcie do mnie'}
       </button>
       {status === 'error' && (
-        <p role="alert" className="text-sm font-bold text-red-700">Nie poszło. Zadzwoń: <CallLink className="underline">667 677 912</CallLink></p>
+        <p role="alert" className="text-sm font-bold text-red-700">Nie udało się wysłać. Zadzwoń: <CallLink className="underline">667 677 912</CallLink></p>
       )}
     </form>
   );

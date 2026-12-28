@@ -3,24 +3,24 @@ const photo = (name) => `/obrazy/landing/${name}.jpg`;
 // Zdjęcia w obrazy/landing wygenerowane AI: ilustracja, nie prawdziwi kursanci.
 export const MACHINES = [
   { id: 'wozek', name: 'Wózek widłowy I i II WJO', photo: photo('wozek'), benefit: 'II WJO to zwykły widlak, I WJO także specjalizowane, np. z wysięgnikiem.' },
-  { id: 'podest', name: 'Podest ruchomy', photo: photo('podest'), benefit: 'Montaże, dachy, elewacje. Sam kręcisz koszem.' },
+  { id: 'podest', name: 'Podest ruchomy', photo: photo('podest'), benefit: 'Montaże, dachy, elewacje. Pracujesz na wysokości.' },
   { id: 'zuraw', name: 'HDS', photo: photo('hds'), benefit: 'Przywozisz i sam rozładowujesz.' },
-  { id: 'suwnica', name: 'Suwnica', photo: photo('suwnica'), benefit: 'Tony przerzucasz jednym pilotem.' },
-  { id: 'gazy', name: 'Gazy', photo: photo('gazy'), benefit: 'Fucha, którą ogarnia mało kto.' },
+  { id: 'suwnica', name: 'Suwnica', photo: photo('suwnica'), benefit: 'Przenosisz ciężkie ładunki, sterując pilotem.' },
+  { id: 'gazy', name: 'Gazy', photo: photo('gazy'), benefit: 'Uprawnienie, które ma niewiele osób.' },
   { id: 'nie-wiem', name: 'Nie wiem, doradźcie', photo: photo('instruktor'), benefit: 'Powiesz, co robisz, a my dobierzemy kurs.' },
 ];
 
 export const STEPS = [
   { title: 'Dzwonisz', text: 'Mówimy, kiedy start i ile to kosztuje.' },
-  { title: 'Ćwiczysz', text: 'Instruktor obok, zero spiny.' },
+  { title: 'Ćwiczysz', text: 'Instruktor jest obok i wszystko pokazuje.' },
   { title: 'Zdajesz', text: 'Egzamin UDT i kwalifikacje są Twoje.' },
 ];
 
 export const FEARS = [
-  ['Nigdy tym nie jeździłem', 'Spoko. Zaczynamy od zera i pokazujemy wszystko po kolei.'],
-  ['A jak obleję?', 'Pytania przerobisz wcześniej w telefonie. A egzamin można powtórzyć.'],
-  ['Pracuję na zmiany', 'Dogadamy się. Robimy też wieczorami i w weekendy.'],
-  ['Ile to kosztuje?', 'Zależy, na co idziesz. Zadzwoń, a cenę poznasz przed zapisem.'],
+  ['Nigdy tym nie jeździłem', 'Spokojnie. Zaczynamy od zera i pokazujemy wszystko po kolei.'],
+  ['A jeśli nie zdam?', 'Pytania przerobisz wcześniej w telefonie. A egzamin można powtórzyć.'],
+  ['Pracuję na zmiany', 'Dopasujemy termin. Zajęcia są też wieczorami i w weekendy.'],
+  ['Ile to kosztuje?', 'Zależy od kursu. Zadzwoń, a cenę poznasz przed zapisem.'],
 ];
 
 // Prawdziwe opinie Google z tabeli website_reviews; `end` ucina automatyczne tłumaczenie doklejone przez Google.
