@@ -74,8 +74,8 @@ ServerSignature Off
   RewriteRule ^(.+)/?$ $1.html [L]
 
   # Nieznane ścieżki poza /pl, /en, /ua → 301 na /pl/ (zmiana URL w pasku)
-  RewriteCond %{REQUEST_URI} !^/(pl|en|ua|obrazy|_next)(/|$) [NC]
-  RewriteCond %{REQUEST_URI} !^/(favicon\.ico|robots\.txt|sitemap\.xml|manifest\.json|sw\.js|404\.html)$ [NC]
+  RewriteCond %{REQUEST_URI} !^/(pl|en|ua|obrazy|_next|zapis)(/|$) [NC]
+  RewriteCond %{REQUEST_URI} !^/(favicon\.ico|robots\.txt|sitemap\.xml|manifest\.json|sw\.js|404\.html|lead\.php)$ [NC]
   RewriteRule ^ /pl/ [R=301,L]
 </IfModule>
 

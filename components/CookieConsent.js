@@ -7,7 +7,7 @@ import { trackCookieConsent } from '@/lib/analytics';
 const translations = {
   pl: {
     title: 'Używamy plików cookie',
-    desc: 'Używamy plików cookie do analizy ruchu i optymalizacji reklam (Google Analytics, Google Ads). Możesz zaakceptować wszystkie lub tylko niezbędne.',
+    desc: 'Używamy plików cookie do analizy ruchu i optymalizacji reklam (Google Analytics, Google Ads, Meta). Możesz zaakceptować wszystkie lub tylko niezbędne.',
     accept: 'Akceptuj wszystkie',
     reject: 'Tylko niezbędne',
     privacy: 'Polityka prywatności',
@@ -15,7 +15,7 @@ const translations = {
   },
   en: {
     title: 'We use cookies',
-    desc: 'We use cookies to analyse traffic and optimise ads (Google Analytics, Google Ads). You can accept all or only essential cookies.',
+    desc: 'We use cookies to analyse traffic and optimise ads (Google Analytics, Google Ads, Meta). You can accept all or only essential cookies.',
     accept: 'Accept all',
     reject: 'Essential only',
     privacy: 'Privacy Policy',
