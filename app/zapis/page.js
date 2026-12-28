@@ -1,6 +1,8 @@
 import { Barlow_Condensed } from 'next/font/google';
 import Image from 'next/image';
 import Link from 'next/link';
+import Stars from '@/components/landing/Stars';
+import Stripe from '@/components/landing/Stripe';
 import CallButton from '@/components/landing/CallButton';
 import Headline from '@/components/landing/Headline';
 import CookieConsent from '@/components/CookieConsent';
@@ -43,7 +45,7 @@ export default function UprawnieniaPage() {
             <div>
               <Headline />
               <p className="mt-3 text-lg text-white/80">Uczymy od zera i po ludzku, aż do egzaminu UDT w Krośnie.</p>
-              <p className="mt-3 font-bold"><span className="text-yellow-400">★★★★★</span> ponad 230 opinii w Google</p>
+              <p className="mt-3 font-bold"><Stars /> ponad 230 opinii w Google</p>
               <CallButton className="mt-4 md:hidden" />
               <NextStart />
               <img src="/obrazy/landing/hero.jpg" alt="" fetchPriority="high" className="mt-5 aspect-[3/2] w-full rounded-3xl object-cover md:max-w-xl" />
@@ -52,7 +54,9 @@ export default function UprawnieniaPage() {
           </div>
         </section>
 
+        <Stripe />
         <Chooser />
+        <Stripe />
 
         <section className="bg-blue-600 py-12 text-white md:py-16">
           <div className="mx-auto max-w-5xl px-5">
@@ -68,6 +72,7 @@ export default function UprawnieniaPage() {
           </div>
         </section>
 
+        <Stripe />
         <TrustWall />
 
         <section className="mx-auto max-w-2xl px-5 py-14 md:py-20">
@@ -80,6 +85,7 @@ export default function UprawnieniaPage() {
           ))}
         </section>
 
+        <Stripe />
         <section className="bg-gradient-to-b from-blue-700 to-[#0F172A] px-4 py-14 md:py-20">
           <div className="mx-auto max-w-md">
             <h2 className="mb-6 text-center text-5xl font-black leading-none text-white md:text-6xl">Pogadajmy o terminie</h2>

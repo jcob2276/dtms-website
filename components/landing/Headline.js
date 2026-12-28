@@ -11,7 +11,7 @@ export default function Headline() {
   const target = useSyncExternalStore(subscribe, readTarget, () => 'na maszynę.');
 
   return (
-    <h1 className="text-[2.9rem] font-black leading-[0.95] md:text-7xl">
+    <h1 className="text-[2.9rem] font-black leading-[0.95] text-balance md:text-6xl">
       Wskakuj {target}<br />
       <span className="text-blue-400">Papiery ogarniesz u nas.</span>
     </h1>

@@ -14,7 +14,7 @@ export default function Chooser() {
   };
 
   return (
-    <section id="maszyny" className="scroll-mt-0 border-t-8 border-blue-600 bg-white py-12 md:py-16">
+    <section id="maszyny" className="scroll-mt-0 bg-white py-12 md:py-16">
       <div className="mx-auto max-w-3xl px-4">
         <h2 className="text-center text-3xl font-black md:text-4xl">Czym chcesz jeździć i kręcić?</h2>
         <p className="mt-2 text-center text-lg text-slate-600">Kliknij w zdjęcie.</p>
