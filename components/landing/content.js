@@ -3,7 +3,7 @@ const photo = (name) => `/obrazy/landing/${name}.jpg`;
 // Zdjęcia w obrazy/landing wygenerowane AI: ilustracja, nie prawdziwi kursanci.
 export const MACHINES = [
   { id: 'wozek', name: 'Wózek widłowy I i II WJO', photo: photo('wozek'), benefit: 'II WJO to zwykły widlak, I WJO także specjalizowane, np. z wysięgnikiem.' },
-  { id: 'podest', name: 'Podest ruchomy', photo: photo('podest'), benefit: 'Sam wjeżdżasz na górę, nie czekasz na gościa z papierami.' },
+  { id: 'podest', name: 'Podest ruchomy', photo: photo('podest'), benefit: 'Montaże, dachy, elewacje. Sam kręcisz koszem.' },
   { id: 'zuraw', name: 'HDS', photo: photo('hds'), benefit: 'Przywozisz i sam rozładowujesz.' },
   { id: 'suwnica', name: 'Suwnica', photo: photo('suwnica'), benefit: 'Tony przerzucasz jednym pilotem.' },
   { id: 'gazy', name: 'Gazy', photo: photo('gazy'), benefit: 'Fucha, którą ogarnia mało kto.' },
