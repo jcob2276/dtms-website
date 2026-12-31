@@ -6,8 +6,9 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## Git na Macu i VPS
 
-- Przed pracą sprawdź `git status`, pobierz `git fetch origin` i sprawdź gałęzie drugiego urządzenia. Nowy temat zacznij od aktualnego `origin/main`. Kontynuując temat, pobierz też uzgodnioną gałąź drugiej strony.
-- Pracuj na własnej gałęzi `mac/<temat>` lub `vps/<temat>`. Zachowaj lokalne zmiany. Bez wymuszonego wysyłania, kasowania cudzych gałęzi i nadpisywania pracy.
-- Po zakończeniu kroku sprawdź różnice, pomiń sekrety, dane prywatne i pliki `.env`, wykonaj testy, commit i push własnej gałęzi. Potwierdź zgodność identyfikatora commita z GitHubem.
-- Przed scaleniem uwzględnij aktualny `origin/main` i powtórz testy. Sprzeczne zmiany uzgodnij z właścicielem. Scalenie do `main` i wdrożenie wymagają jego wyraźnej zgody.
+- Oba urządzenia pracują na jednej gałęzi `wspolna` z `origin/wspolna`. Agent obsługuje Git za użytkownika. Nie twórz osobnych gałęzi dla urządzeń ani tematów.
+- Przed pracą sprawdź `git status -sb`. W czystym katalogu na `wspolna` uruchom `git odbierz`. W nowym klonie bez tego skrótu pobierz `git fetch origin` i zaktualizuj czystą gałąź przez `git merge --ff-only --no-overwrite-ignore origin/wspolna`.
+- Po zakończeniu kroku sprawdź różnice i przetestuj wynik. Zapisz w commicie wyłącznie sprawdzone pliki, bez sekretów, danych prywatnych i plików `.env`. Uruchom `git przekaz` lub w nowym klonie `git push origin wspolna:wspolna`. Potwierdź zgodność commita z GitHubem.
+- Przy lokalnych zmianach lub rozbieżnej historii zachowaj obie wersje i porównaj różnice. Nie wymuszaj wysyłki, nie usuwaj pracy i nie nadpisuj plików. Sprzeczne zmiany uzgodnij z właścicielem.
+- Zmiana `main` i publikacja na produkcji wymagają osobnej zgody właściciela. Nie przenoś automatycznie zmian między `wspolna` i `main`.
 - To repozytorium jest publiczne. Każda wysłana gałąź jest widoczna publicznie.
