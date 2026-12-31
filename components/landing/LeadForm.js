@@ -14,6 +14,8 @@ function reportLead() {
   window.gtag?.('event', 'generate_lead');
   // Pixel ładuje GTM; tutaj tylko zdarzenie konwersji.
   window.fbq?.('track', 'Lead');
+  // Kampania optymalizuje na Contact, więc formularz liczy się tak samo jak kliknięcie numeru.
+  window.fbq?.('track', 'Contact');
 }
 
 export default function LeadForm({ machine = 'nie-wiem' }) {
