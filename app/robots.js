@@ -9,7 +9,7 @@ export default function robots() {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/_next/'],
+        disallow: ['/api/'],
       },
       ...BLOCKED_BOTS.map((bot) => ({ userAgent: bot, disallow: ['/'] })),
     ],
